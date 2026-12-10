@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT PAGE TITLE & SEARCH DESCRIPTION HERE -->
+<title>Beatrice Odongo | Customer Operations, Reconciliation &amp; Team Supervision, Nairobi</title>
+<meta name="description" content="Beatrice Odongo is a Nairobi-based Customer Operations, Reconciliation Specialist, and Team Supervisor with 13+ years of practical experience across customer relationship management, trade development, dispute resolution, and financial operations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* EXECUTIVE CRIMSON RED & MUSTARD GOLD PALETTE */
+  --bg:#faf6ef; --surface:#fffdf9; --ink:#241c1a; --muted:#685b54;
+  --line:#e6d8c3; --accent:#8b1e24; --accent-dark:#6b1419; --accent-soft:#f8ece6; --accent-ink:#fff;
+  --mustard:#c68b2c; --mustard-soft:#f7ebd2; --mustard-ink:#6b460c;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(4rem,9vw,7rem) 0}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,6vw,4.1rem)}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:1rem}
+h3{font-size:1.25rem}
+p{max-width:62ch}
+.lead{color:var(--muted);font-size:1.15rem}
+
+/* NAV */
+header{position:sticky;top:0;z-index:20;background:rgba(250,246,239,.92);backdrop-filter:blur(10px);border-bottom:2px solid var(--mustard)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--serif);font-weight:600;font-size:1.2rem;text-decoration:none;color:var(--accent)}
+.links{display:flex;gap:1.75rem;list-style:none;padding:0}
+.links a{text-decoration:none;font-size:.97rem;font-weight:500;color:var(--muted);padding:.25rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.links a:hover{color:var(--accent);border-color:var(--mustard)}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:.4rem .7rem;font:inherit;cursor:pointer;color:var(--ink)}
+
+/* BUTTONS */
+.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);padding:.85rem 1.6rem;border-radius:999px;font-weight:600;text-decoration:none;border:0;font-family:inherit;font-size:1rem;cursor:pointer;box-shadow:0 6px 16px -6px rgba(139,30,36,.45);transition:transform .2s,background .2s}
+.btn:hover{background:var(--accent-dark);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--mustard);box-shadow:none}
+.btn.ghost:hover{background:var(--mustard);color:#fff}
+
+/* HERO */
+.hero{padding-top:clamp(3rem,8vw,6rem);background:linear-gradient(180deg,rgba(198,139,44,.08) 0%,rgba(250,246,239,0) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3.5rem;align-items:center}
+.hero h1{margin:.5rem 0 1.25rem}
+.hero .lead{margin-bottom:2rem}
+.cta{display:flex;flex-wrap:wrap;gap:.9rem}
+.where{color:var(--accent);font-size:.95rem;font-weight:600;letter-spacing:.02em}
+
+/* Ledger */
+.ledger{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:18px;padding:1.25rem 1.4rem;box-shadow:0 18px 40px -24px rgba(36,28,26,.35)}
+.ledger-head{display:flex;justify-content:space-between;font-size:.85rem;color:var(--muted);padding-bottom:.7rem;border-bottom:1px solid var(--line);font-weight:600}
+.row{display:grid;grid-template-columns:1fr auto auto;gap:.9rem;align-items:center;padding:.8rem 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.row:last-of-type{border-bottom:0}
+.amt{font-variant-numeric:tabular-nums;font-weight:500;color:var(--muted)}
+.tag-status{font-size:.8rem;font-weight:600;padding:.15rem .65rem;border-radius:999px;background:var(--mustard-soft);color:var(--mustard-ink);transition:background .5s,color .5s}
+.row.ok .tag-status{background:var(--accent-soft);color:var(--accent)}
+.ledger-foot{margin-top:.6rem;font-size:.85rem;color:var(--accent);font-weight:600}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3.5rem;align-items:start}
+.about-grid p+p{margin-top:1rem}
+.callout-box{margin-top:1.75rem;padding:1.25rem 1.4rem;background:var(--surface);border-left:4px solid var(--mustard);border-radius:0 12px 12px 0;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.98rem;color:var(--ink)}
+.skills-group{margin-bottom:1.75rem}
+.skills-group:last-child{margin-bottom:0}
+.skills{display:flex;flex-wrap:wrap;gap:.55rem;list-style:none;padding:0;margin-top:.5rem}
+.skills li{background:var(--surface);border:1px solid var(--line);padding:.4rem .95rem;border-radius:999px;font-size:.92rem;transition:border-color .2s,background .2s}
+.skills li:hover{border-color:var(--mustard);background:var(--mustard-soft)}
+.skills li.platform{background:var(--accent-soft);border-color:rgba(139,30,36,.2);color:var(--accent);font-weight:600}
+.skills li.platform:hover{border-color:var(--accent);background:#f2dcd4}
+.skills-title{font-size:1.05rem;margin-bottom:.75rem;color:var(--ink)}
+
+/* EXPERIENCE TIMELINE */
+.exp-section{border-top:1px solid var(--line);background:rgba(255,253,249,.45)}
+.timeline{display:grid;gap:1.5rem;margin-top:2.25rem;position:relative}
+.exp-item{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:16px;padding:1.5rem 1.75rem;transition:border-color .2s,transform .2s}
+.exp-item:hover{border-color:var(--mustard);transform:translateY(-2px)}
+.exp-top{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.5rem;margin-bottom:.75rem;padding-bottom:.65rem;border-bottom:1px dashed var(--line)}
+.exp-role{font-family:var(--serif);font-size:1.2rem;font-weight:600;color:var(--ink)}
+.exp-org{font-weight:600;color:var(--accent);font-size:.98rem}
+.exp-date{font-size:.88rem;color:var(--mustard-ink);background:var(--mustard-soft);padding:.2rem .75rem;border-radius:999px;border:1px solid rgba(198,139,44,.3);font-weight:600}
+.exp-list{padding-left:1.2rem;display:grid;gap:.4rem;color:var(--muted);font-size:.97rem}
+.exp-list li::marker{color:var(--mustard)}
+.edu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem;margin-top:2.5rem}
+.edu-card{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--mustard);border-radius:14px;padding:1.25rem 1.4rem}
+.edu-card h4{font-family:var(--serif);font-size:1.05rem;margin-bottom:.25rem;color:var(--accent)}
+.edu-card p{font-size:.92rem;color:var(--muted)}
+
+/* WORK */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 32px -20px rgba(139,30,36,.3)}
+.thumb{aspect-ratio:16/10;display:block;width:100%}
+.card-body{padding:1.4rem;display:flex;flex-direction:column;gap:.7rem;flex:1}
+.card-body p{color:var(--muted);font-size:.98rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0}
+.tags li{font-size:.8rem;background:var(--mustard-soft);color:var(--mustard-ink);padding:.15rem .65rem;border-radius:999px;font-weight:600}
+.card a.view{margin-top:auto;font-weight:600;color:var(--accent);text-decoration:none;border-bottom:2px solid transparent;align-self:flex-start}
+.card a.view:hover{border-color:var(--mustard)}
+
+/* WHERE TO FIND ME */
+.find{background:linear-gradient(135deg,#7a181e 0%,#581014 100%);color:#faf6ef;border-top:4px solid var(--mustard)}
+.find h2{color:#fff}
+.find .lead{color:#f2dfbe}
+.socials{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,300px));gap:1rem;margin-top:2.5rem}
+.social{background:rgba(255,255,255,.08);border:1px solid rgba(232,184,96,.4);border-radius:16px;padding:1.4rem;text-decoration:none;color:#fff;display:flex;flex-direction:column;gap:.5rem;transition:background .2s,transform .2s}
+.social:hover{background:rgba(198,139,44,.22);transform:translateY(-3px)}
+.social svg{width:30px;height:30px;fill:none;stroke:#f0c36d;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.social strong{font-family:var(--serif);font-size:1.15rem;font-weight:500}
+.social span{font-size:.9rem;color:#f2dfbe}
+.loc{margin-top:2rem;display:flex;align-items:center;gap:.6rem;color:#f7ebd2}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3.5rem;margin-top:2rem}
+form{display:grid;gap:1.1rem}
+label{display:grid;gap:.35rem;font-weight:500;font-size:.95rem}
+input,textarea{font:inherit;padding:.8rem 1rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);width:100%}
+input:focus,textarea:focus{outline:2px solid var(--mustard);border-color:var(--mustard)}
+textarea{min-height:140px;resize:vertical}
+.form-note{font-size:.95rem;color:var(--accent);min-height:1.4em;font-weight:500}
+.direct{display:grid;gap:1rem;align-content:start}
+.copy{display:flex;justify-content:space-between;align-items:center;gap:1rem;text-align:left;width:100%;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--mustard);border-radius:14px;padding:1rem 1.2rem;font:inherit;color:var(--ink);cursor:pointer;transition:border-color .2s}
+.copy:hover{border-color:var(--accent)}
+.copy small{display:block;color:var(--muted);font-size:.85rem}
+.copy .state{font-size:.85rem;font-weight:600;color:var(--accent);white-space:nowrap}
+
+/* FOOTER */
+footer{border-top:2px solid var(--mustard);padding:2rem 0;color:var(--muted);font-size:.95rem;background:var(--surface)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer a{color:var(--accent);font-weight:600}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:2.5rem}
+  .cards{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .menu{display:block}
+  .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 1.25rem 1rem}
+  .links.open{display:flex}
+  .links a{display:block;padding:.8rem 0}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ NAVIGATION ============ -->
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="#top">Beatrice Odongo</a>
+    <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+    <ul class="links" id="links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#work">Highlights</a></li>
+      <li><a href="#find">Where to Find Me</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="where">Nairobi, Kenya • 13+ Years of Practical Experience</p>
+
+      <h1>Customer Operations, Reconciliation &amp; Team Leadership.</h1>
+
+      <p class="lead">I'm Beatrice, a versatile operations and customer relationship specialist with 13+ years of experience spanning customer service, team supervision, trade development, dispute resolution, and financial reconciliation. I bring clarity to complex workflows and build lasting trust with customers and teams alike.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Get in Touch</a>
+        <a class="btn ghost" href="#experience">Explore my experience</a>
+      </div>
+    </div>
+
+    <div class="ledger" aria-hidden="true">
+      <div class="ledger-head"><span>Daily operations &amp; records</span><span>Status</span></div>
+      <div class="row"><span>Customer escalation #4821</span><span class="amt">CRM Ticket</span><span class="tag-status">Pending</span></div>
+      <div class="row"><span>Distributor onboarding &amp; QA</span><span class="amt">Field Ops</span><span class="tag-status">Pending</span></div>
+      <div class="row"><span>Account &amp; refund audit #0917</span><span class="amt">Reconciled</span><span class="tag-status">Pending</span></div>
+      <div class="row"><span>Team KPI &amp; SLA review</span><span class="amt">Weekly</span><span class="tag-status">Pending</span></div>
+      <p class="ledger-foot" id="ledgerFoot">Verifying operations…</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT & SKILLS ============ -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <h2>About</h2>
+
+      <p>Over 13 years of practical experience, I have built a well-rounded career across customer-facing, supervisory, commercial, and financial operations roles. Starting on the front line at Century Cinemax, I progressed into supervising brand ambassadors at Capwell Industries, supporting high-volume customer service at Call Centre International Kenya, and driving distributor relationships at KOKO Networks.</p>
+      <p>Most recently at M-KOPA Solar (2021–2025), I served as a Payment Analyst and Reconciliation Specialist—reconciling accounts, resolving complex customer disputes, and maintaining accurate financial records. Across every role, I have developed strong capabilities in customer relationship management, problem-solving, payment processing, dispute resolution, sales, and cross-functional collaboration—enabling me to adapt quickly, handle challenging situations, and contribute positively to business operations and customer satisfaction.</p>
+      <div class="callout-box">
+        I am seeking an opportunity to expand my skills, grow professionally, and make a meaningful contribution to your organisation—bringing 13+ years of practical experience, demonstrated capabilities, willingness to learn, and immediate value to the team.
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="skills-group">
+        <h3 class="skills-title">Core strengths &amp; capabilities</h3>
+        <ul class="skills">
+          <li>Customer relationship management (CRM)</li>
+          <li>Supervisory skills &amp; team leadership</li>
+          <li>Employee onboarding &amp; performance monitoring</li>
+          <li>Customer complaint &amp; dispute resolution</li>
+          <li>Account management &amp; retention</li>
+          <li>Sales &amp; distributor engagement</li>
+          <li>Cross-functional collaboration</li>
+          <li>Payment reconciliation &amp; refund processing</li>
+          <li>Data cleaning, analysis &amp; reporting</li>
+          <li>Time management &amp; organization</li>
+        </ul>
+      </div>
+
+      <div class="skills-group">
+        <h3 class="skills-title">CRM, support &amp; office platforms</h3>
+        <p style="font-size:.92rem;color:var(--muted);margin-bottom:.65rem">Experienced in managing customer interactions, tracking issues, maintaining accurate records, and ensuring effective follow-ups across:</p>
+        <ul class="skills">
+          <li class="platform">Zendesk</li>
+          <li class="platform">Freshdesk</li>
+          <li class="platform">Freshchat</li>
+          <li class="platform">GoHighLevel</li>
+          <li class="platform">Salesforce</li>
+          <li class="platform">Microsoft Excel</li>
+          <li class="platform">Microsoft Word</li>
+          <li class="platform">Microsoft Access &amp; PowerPoint</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="exp-section">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Career experience</h2>
+      <p class="lead">13+ years of hands-on leadership, customer care, trade development, and operational accuracy across Nairobi.</p>
+    </div>
+
+    <div class="timeline">
+      <!-- ROLE 1 -->
+      <article class="exp-item reveal">
+        <div class="exp-top">
+          <div>
+            <div class="exp-role">Payment Analyst &amp; Reconciliation Specialist</div>
+            <div class="exp-org">M-KOPA Solar</div>
+          </div>
+          <span class="exp-date">August 2021 – August 2025</span>
+        </div>
+        <ul class="exp-list">
+          <li>Managed payment reconciliation and refund processing, resolving incorrect and unmatched customer payments accurately.</li>
+          <li>Investigated failed, missing and incorrect transactions, identified discrepancies and supported timely resolutions.</li>
+          <li>Verified refund transactions and account adjustments for accuracy and compliance with company procedures.</li>
+          <li>Processed refunds following confirmed product returns, cancellations and payment errors.</li>
+          <li>Cleaned, analysed and maintained payment and customer data in Microsoft Excel to support accurate reporting.</li>
+          <li>Prepared payment reports and maintained financial records for operational monitoring and decision-making.</li>
+          <li>Collaborated with cross-functional teams to improve payment processes and customer resolution workflows.</li>
+          <li>Contributed to an improved refund process that was adopted by management.</li>
+        </ul>
+      </article>
+
+      <!-- ROLE 2 -->
+      <article class="exp-item reveal">
+        <div class="exp-top">
+          <div>
+            <div class="exp-role">Trade Development Representative</div>
+            <div class="exp-org">KOKO Networks Limited</div>
+          </div>
+          <span class="exp-date">September 2017 – March 2018</span>
+        </div>
+        <ul class="exp-list">
+          <li>Recruited, onboarded and supported distributors and agents using company products.</li>
+          <li>Managed distributor and customer relationships throughout the product lifecycle.</li>
+          <li>Collected and reported competitor and market intelligence.</li>
+          <li>Supported product servicing and maintained post-sale relationships to encourage customer retention.</li>
+        </ul>
+      </article>
+
+      <!-- ROLE 3 -->
+      <article class="exp-item reveal">
+        <div class="exp-top">
+          <div>
+            <div class="exp-role">Customer Service Representative</div>
+            <div class="exp-org">Call Centre International Kenya</div>
+          </div>
+          <span class="exp-date">September 2015 – August 2017</span>
+        </div>
+        <ul class="exp-list">
+          <li>Handled inbound customer calls, responded to enquiries and resolved customer issues.</li>
+          <li>Verified customer information, updated system records and provided pricing and product information.</li>
+          <li>Registered customers following purchases and conducted payment follow-ups for partial payments.</li>
+          <li>Maintained compliance with company policies and customer service standards.</li>
+        </ul>
+      </article>
+
+      <!-- ROLE 4 -->
+      <article class="exp-item reveal">
+        <div class="exp-top">
+          <div>
+            <div class="exp-role">Supervisor</div>
+            <div class="exp-org">Capwell Industries Ltd</div>
+          </div>
+          <span class="exp-date">February 2015 – July 2015</span>
+        </div>
+        <ul class="exp-list">
+          <li>Supervised brand ambassadors across assigned outlets and monitored promotional activity execution.</li>
+          <li>Prepared weekly performance and activity reports and monitored promotional materials.</li>
+          <li>Addressed customer requests and supported recruitment, interviewing and onboarding of brand ambassadors.</li>
+        </ul>
+      </article>
+
+      <!-- ROLE 5 -->
+      <article class="exp-item reveal">
+        <div class="exp-top">
+          <div>
+            <div class="exp-role">Cashier &amp; Customer Attendant</div>
+            <div class="exp-org">Century Cinemax</div>
+          </div>
+          <span class="exp-date">July 2011 – October 2013</span>
+        </div>
+        <ul class="exp-list">
+          <li>Processed cash and electronic payments and assisted customers with ticket purchases, bookings and enquiries.</li>
+          <li>Resolved customer complaints professionally and promoted cinema services, screenings and refreshments.</li>
+          <li>Maintained cash records, balanced daily sales transactions and supported stock monitoring.</li>
+          <li>Coordinated with colleagues to support smooth customer entry and daily cinema operations.</li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- EDUCATION & TRAINING -->
+    <div class="edu-grid reveal">
+      <div class="edu-card">
+        <h4>Computer Applications &amp; Office Suite</h4>
+        <p><strong>St. Francis Computer College, Karen</strong> • July 2010 – September 2010</p>
+        <p style="margin-top:.35rem">Microsoft Excel, Word, Access, PowerPoint &amp; Internet Applications</p>
+      </div>
+      <div class="edu-card">
+        <h4>Certificate in Cosmetology</h4>
+        <p><strong>Beauty Point School of Hairdressing &amp; Beauty Therapy</strong> • October 2010 – April 2011</p>
+        <p style="margin-top:.35rem">Client care, personal presentation &amp; service excellence</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HIGHLIGHTS ============ -->
+<section id="work">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Operational highlights</h2>
+      <p class="lead">Key areas where I bring immediate value across customer service, team leadership, and data accuracy.</p>
+    </div>
+    <div class="cards">
+
+      <article class="card reveal">
+        <svg class="thumb" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Customer Operations and CRM"><rect width="320" height="200" fill="#f7ebd2"/><circle cx="110" cy="100" r="46" fill="#c68b2c" opacity=".4"/><circle cx="170" cy="100" r="46" fill="#8b1e24" opacity=".5"/><circle cx="230" cy="100" r="46" fill="#241c1a" opacity=".25"/></svg>
+        <div class="card-body">
+          <h3>Customer relationship &amp; dispute resolution</h3>
+          <p>Managing end-to-end customer interactions across Zendesk, Freshdesk, Freshchat, GoHighLevel, and Salesforce—turning complex complaints and account issues into clear, timely resolutions.</p>
+          <ul class="tags"><li>CRM Platforms</li><li>Dispute Resolution</li><li>Retention</li></ul>
+          <a class="view" href="#contact">Discuss this experience</a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <svg class="thumb" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Team Supervision and Trade Growth"><rect width="320" height="200" fill="#f5ede3"/><rect x="50" y="110" width="30" height="50" fill="#c68b2c" opacity=".65"/><rect x="100" y="80" width="30" height="80" fill="#8b1e24" opacity=".6"/><rect x="150" y="95" width="30" height="65" fill="#c68b2c" opacity=".8"/><rect x="200" y="50" width="30" height="110" fill="#8b1e24" opacity=".88"/><rect x="250" y="70" width="30" height="90" fill="#c68b2c" opacity=".7"/></svg>
+        <div class="card-body">
+          <h3>Team supervision &amp; trade development</h3>
+          <p>Recruiting, onboarding, and coaching field teams and distributors—tracking weekly performance KPIs, gathering market intelligence, and ensuring consistent service quality across outlets.</p>
+          <ul class="tags"><li>Team Supervision</li><li>Onboarding</li><li>Sales &amp; Field Ops</li></ul>
+          <a class="view" href="#contact">Discuss this experience</a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <svg class="thumb" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Reconciliation and Excel Reporting"><rect width="320" height="200" fill="#f8ece6"/><rect x="40" y="40" width="240" height="22" rx="6" fill="#8b1e24" opacity=".88"/><rect x="40" y="80" width="170" height="14" rx="6" fill="#c68b2c" opacity=".65"/><rect x="40" y="108" width="210" height="14" rx="6" fill="#8b1e24" opacity=".4"/><rect x="40" y="136" width="120" height="14" rx="6" fill="#c68b2c" opacity=".65"/></svg>
+        <div class="card-body">
+          <h3>Reconciliation &amp; Excel data reporting</h3>
+          <p>Cleaning, analyzing, and reconciling high-volume transaction and customer records in Microsoft Excel—flagging discrepancies early and delivering clear reports for leadership and audits.</p>
+          <ul class="tags"><li>Reconciliation</li><li>Microsoft Excel</li><li>Data Analysis</li></ul>
+          <a class="view" href="#contact">Discuss this experience</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHERE TO FIND ME ============ -->
+<section id="find" class="find">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Where to find me</h2>
+      <p class="lead">Connect with me on LinkedIn, or send a message below to discuss opportunities.</p>
+    </div>
+    <div class="socials reveal">
+      <a class="social" href="https://www.linkedin.com/in/beatrice-o-8bb27114a/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2.5 2.5 0 0 1 5 0v3"/></svg>
+        <strong>LinkedIn</strong><span>Career history and updates</span>
+      </a>
+    </div>
+    <p class="loc reveal">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.100 7-11a7 7 0 0 0-14 0c0 4.900 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>
+      Based in Nairobi, Kenya • Open to local &amp; remote roles
+    </p>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Get in touch</h2>
+      <p class="lead">Looking for a dedicated Customer Operations Specialist, Team Supervisor, or Reconciliation Analyst? Send a message and I'll reply soon.</p>
+    </div>
+    <div class="contact-grid">
+      <form id="contactForm" action="#" method="post" class="reveal">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+        <label>Name<input type="text" name="name" autocomplete="name" required></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required></label>
+        <label>Message<textarea name="message" required></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+
+      <div class="direct reveal">
+        <button class="copy" type="button" data-copy="beatriceaodongo@gmail.com">
+          <span><small>Email</small>beatriceaodongo@gmail.com</span><span class="state">Copy</span>
+        </button>
+        <button class="copy" type="button" data-copy="+254 703 664 930">
+          <span><small>Phone / WhatsApp</small>+254 703 664 930</span><span class="state">Copy</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Beatrice Odongo. All rights reserved.</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+// Mobile menu
+const menu=document.querySelector('.menu'),links=document.getElementById('links');
+menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+links.addEventListener('click',e=>{if(e.target.tagName==='A'){links.classList.remove('open');menu.setAttribute('aria-expanded',false)}});
+
+// Year in footer
+document.getElementById('year').textContent=new Date().getFullYear();
+
+// Scroll reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// Hero ledger
+const rows=[...document.querySelectorAll('.ledger .row')],foot=document.getElementById('ledgerFoot');
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+rows.forEach((r,i)=>setTimeout(()=>r.classList.add('ok'),still?0:700+i*550));
+setTimeout(()=>foot.textContent='All operations verified',still?0:700+rows.length*550);
+rows.forEach(r=>r.querySelector('.tag-status').textContent='Pending');
+const flip=()=>rows.forEach(r=>{if(r.classList.contains('ok'))r.querySelector('.tag-status').textContent='Verified'});
+setInterval(flip,300);
+
+// Click-to-copy
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  const s=b.querySelector('.state');
+  const text=b.dataset.copy;
+  try{
+    await navigator.clipboard.writeText(text);
+    s.textContent='Copied';
+  }catch{
+    const ta=document.createElement('textarea');
+    ta.value=text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      s.textContent='Copied';
+    }catch{
+      s.textContent='Press Ctrl+C';
+    }
+    document.body.removeChild(ta);
+  }
+  setTimeout(()=>s.textContent='Copy',2000);
+}));
+
+// Contact form
+const FORM_ENDPOINT='https://formspree.io/f/xeakoned';
+document.getElementById('contactForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const form=e.target,note=document.getElementById('formNote'),btn=form.querySelector('button[type=submit]');
+  if(!FORM_ENDPOINT){note.textContent='Form not connected yet. Add your endpoint in the script (FORM_ENDPOINT).';return}
+  btn.disabled=true;note.textContent='Sending…';
+  try{
+    const res=await fetch(FORM_ENDPOINT,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+    if(res.ok){note.textContent='Thanks! Your message was sent. I will reply soon.';form.reset()}
+    else{note.textContent='Something went wrong. Please try again or email me directly.'}
+  }catch{note.textContent='Could not send. Check your connection or email me directly.'}
+  btn.disabled=false;
+});
+</script>
+</body>
+</html>
